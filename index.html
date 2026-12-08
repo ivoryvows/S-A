@@ -23,7 +23,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
-:root{
   :root {
   color-scheme: only light;
 }
@@ -60,7 +59,7 @@ body:before{
 .dot-field{
   position:absolute;
   inset:0;
-  z-index:6;
+  z-index:3;
   overflow:hidden;
   pointer-events:none;
 }
@@ -975,7 +974,7 @@ document.querySelectorAll(".dot-section").forEach(section=>{
 
   section.prepend(field);
 
-  const count=section.classList.contains("family-wrap")?45:65;
+  const count=section.classList.contains("family-wrap")?18:24;
 
   function createDots(){
 
